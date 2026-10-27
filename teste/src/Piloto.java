@@ -1,21 +1,21 @@
 public class Piloto extends Funcionario {
 
-    private String numero;
+    private int numero;
     private String peso;
  
 public Piloto() {
-        numero = "";
+        numero = 0;
         peso = "";
     }
     
-public Piloto (String numero, String peso) {
+public Piloto (int numero, String peso) {
     this.numero = numero;
     this.peso = peso;
 }
 
 
 
-public void setNumero (String numero) {
+public void setNumero (int numero) {
     this.numero = numero;
 }
 public void setPeso (String peso) {
@@ -24,7 +24,7 @@ public void setPeso (String peso) {
     
 
 
-public String getNumero() {return numero;}
+public int getNumero() {return numero;}
 public String getPeso() {return peso;}
 
 
