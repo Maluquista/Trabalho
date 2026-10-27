@@ -5,14 +5,12 @@ public class Funcionario {
     private double salario = 0;
 
     public Funcionario(){
-
         nome = "";
         idade = 0;
         salario = 0;
     }
 
     public Funcionario(String nomeset, int idadeset, double salarioset){
-
         nome = nomeset;
         idade = idadeset;
         salario = salarioset;
