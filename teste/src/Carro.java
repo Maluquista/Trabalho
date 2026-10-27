@@ -6,7 +6,6 @@ public class Carro {
     private int ano = 0;
 
     public Carro(){
-
         modelo = "";
         numero = 0;
         potencia = 0;
