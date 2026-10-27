@@ -1,18 +1,36 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Other/File.java to edit this template
- */
+public class Piloto extends Funcionario {
 
-/**
- *
- * @author gusta
- */
-public class Piloto {
-
-    /**
-     * @param args the command line arguments
-     */
-    public static void main(String args[]) {
-        // TODO code application logic here
+    private String numero;
+    private String peso;
+ 
+public Piloto() {
+        numero = "";
+        peso = "";
     }
+    
+public Piloto (String numero, String peso) {
+    this.numero = numero;
+    this.peso = peso;
 }
+
+
+
+public void setNumero (String numero) {
+    this.numero = numero;
+}
+public void setPeso (String peso) {
+    this.peso = peso;
+}
+    
+
+
+public String getNumero() {return numero;}
+public String getPeso() {return peso;}
+
+
+
+public String toString() {
+    return "Numero: " + getNumero() +
+            "\nPeso: " + getPeso();
+}
+}    
