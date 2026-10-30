@@ -19,15 +19,6 @@ public class Carro {
         ano = anoset;
     }
 
-    public int acelerar(){
-
-        int podio[] = new int[2];
-
-        for(int i = 0; )
-
-        return 0;
-    }
-
     public void setModelo(String modeloset){modelo = modeloset;}
     public void setNumero(int numeroset){numero = numeroset;}
     public void setPotencia(int potenciaset){potencia = potenciaset;}
