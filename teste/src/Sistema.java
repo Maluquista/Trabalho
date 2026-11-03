@@ -27,7 +27,13 @@ public class Sistema {
             System.out.println("Carro = \n");
             System.out.println("Modelo: ");
             String modelo = sc.next();
-
+            System.out.println("Número: ");
+            int numero = sc.nextInt();
+            System.out.println("Potência: ");
+            int potencia = sc.nextInt();
+            System.out.println("Ano: ");
+            int ano = sc.nextInt();
+            
         }
 
     }
