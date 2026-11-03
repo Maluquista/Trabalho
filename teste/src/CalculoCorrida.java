@@ -2,41 +2,41 @@ import java.util.ArrayList;
 
 public class CalculoCorrida {
 
-    public String calcularOrdem(ArrayList<Carro> carros) {
+    public void calcularOrdem(ArrayList<Carro> carros) {
+
+        //cópia da lista original
+        ArrayList<Carro> ordem = new ArrayList<Carro>(carros);
 
         Carro aux;
 
-        // Ordenar pela potência
-        for (int i = 0; i < carros.size() - 1; i++) {
+        //Ordena pela potencia
+        for (int i = 0; i < ordem.size() - 1; i++) {
 
-            for (int j = i + 1; j < carros.size(); j++) {
+            for (int j = i + 1; j < ordem.size(); j++) {
 
-                if (carros.get(i).getPotencia() <
-                    carros.get(j).getPotencia()) {
+                if (ordem.get(i).getPotencia() <
+                    ordem.get(j).getPotencia()) {
 
-                    aux = carros.get(i);
+                    aux = ordem.get(i);
 
-                    carros.set(i, carros.get(j));
+                    ordem.set(i, ordem.get(j));
 
-                    carros.set(j, aux);
+                    ordem.set(j, aux);
                 }
             }
         }
 
-        // Mostrar resultado
-        String resultado = "ORDEM DE CHEGADA\n";
+        //Exibe ordem de chegada
+        System.out.println("\n===== ORDEM DA CORRIDA =====");
 
-        for (int i = 0; i < carros.size(); i++) {
+        for (int i = 0; i < ordem.size(); i++) {
 
-            resultado += "\n" + (i + 1) + "º Lugar";
-            resultado += "\nModelo: " +
-                         carros.get(i).getModelo();
-
-            resultado += "\nPotência: " +
-                         carros.get(i).getPotencia() + " CV\n";
+            System.out.println("\n" + (i + 1) + "º Lugar");
+            System.out.println("Carro: " +
+                    ordem.get(i).getModelo());
+            System.out.println("Potência: " +
+                    ordem.get(i).getPotencia() + " CV");
         }
-
-        return resultado;
     }
 
 }
