@@ -1,18 +1,37 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Other/File.java to edit this template
- */
+public class Engenheiro extends Funcionario {
 
-/**
- *
- * @author gusta
- */
-public class Engenheiro {
-
-    /**
-     * @param args the command line arguments
-     */
-    public static void main(String args[]) {
-        // TODO code application logic here
+    private String area;
+    private String experiencia;
+ 
+public Engenheiro() {
+        area = "";
+        experiencia = "";
     }
+    
+public Engenheiro (String area, String experiencia) {
+    this.area = area;
+    this.experiencia = experiencia;
 }
+
+
+
+public void setArea (String area) {
+    this.area = area;
+}
+public void setExperiencia (String experiencia) {
+    this.experiencia = experiencia;
+}
+    
+
+
+public String getArea() {return area;}
+public String getExperiencia() {return experiencia;}
+
+
+
+public String toString() {
+    return super.toString() 
+        + "Numero: " + getArea()
+        + "\nPeso: " + getExperiencia();
+}
+}    
