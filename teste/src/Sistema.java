@@ -10,36 +10,92 @@ public class Sistema {
     static ArrayList<Mecanico> mecanicos = new ArrayList<>();
     static ArrayList<Engenheiro> engenheiros = new ArrayList<>();
 
-    public void informar() {
 
+    public static void informar() {
+
+
+        int c  = 0;
         while (true) {
-            int c  = 0;
-            System.out.println("----------------------------------------\nInforme os dados da equipe" + (c + 1) + " da corrida:\n----------------------------------------");
 
-            System.out.println("Funcionários = \n");
-            System.out.println("Piloto: ");
-            String piloto = sc.next();
-            System.out.println();
-            System.out.println("Mecânico: ");
-            String mecanico = sc.next();
-            System.out.println("Engenheiro: ");
 
-            System.out.println("Carro = \n");
-            System.out.println("Modelo: ");
-            String modelo = sc.next();
-            System.out.println("Número: ");
-            int numero = sc.nextInt();
-            System.out.println("Potência: ");
-            int potencia = sc.nextInt();
-            System.out.println("Ano: ");
-            int ano = sc.nextInt();
-            
+            System.out.println("Deseja informar uma equipe de corrido? S/N");
+            char r = sc.next().charAt(0);
+
+            if(r == 'S' || r == 's') {
+
+
+                System.out.println("----------------------------------------\nInforme os dados da equipe " + (c + 1) + " da corrida:\n----------------------------------------");
+
+                System.out.println("Funcionários = \n");
+
+                for(int c2 = 0; c2 <= 2; c2++) {
+                    if (c2 == 0) {
+                        System.out.println("Piloto =");
+                    }
+                    if(c2 == 1){
+                        System.out.println("Mecânico =");
+                    }
+                    if(c2 == 2){
+                        System.out.println("Engenheiro =");
+                    }
+
+                    System.out.println("Nome: ");
+                    String nome = sc.next();
+                    System.out.println("Idade: ");
+                    int idade = sc.nextInt();
+                    System.out.println("Salário: ");
+                    double salario = sc.nextDouble();
+
+                    if (c2 == 0) {
+                        System.out.println("Número: ");
+                        int numero = sc.nextInt();
+                        System.out.println("Peso: ");
+                        double peso = sc.nextDouble();
+                        System.out.println();
+                        Piloto piloto = new Piloto(nome,idade,salario,numero,peso);
+                        funcionarios.add(piloto);
+                    }
+                    //
+                    if (c2 == 1) {
+                        System.out.println("Especialidade: ");
+                        String especialidade = sc.next();
+                        Mecanico mecanico = new Mecanico(nome,idade,salario,especialidade);
+                        funcionarios.add(mecanico);
+                    }
+                    //
+                    if (c2 == 2) {
+                        System.out.println("Área: ");
+                        String area = sc.next();
+                        System.out.println("Experiência: ");
+                        String experiencia = sc.next();
+                        Engenheiro engenheiro = new Engenheiro(nome,idade,salario,area,experiencia);
+                        funcionarios.add(engenheiro);
+                    }
+                }
+                System.out.println("Carro = \n");
+                System.out.println("Modelo: ");
+                String modelo = sc.next();
+                sc.next();
+                System.out.println("Número: ");
+                int numero = sc.nextInt();
+                System.out.println("Potência: ");
+                int potencia = sc.nextInt();
+                System.out.println("Ano: ");
+                int ano = sc.nextInt();
+
+                Carro carro = new Carro(modelo,numero,potencia,ano);
+                carros.add(carro);
+            }
+
+
+            else{break;}
+            c++;
         }
 
     }
     public static void main(String[]args){
 
-
+        informar();
 
 
     }

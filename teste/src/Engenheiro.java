@@ -3,9 +3,9 @@ public class Engenheiro extends Funcionario {
     private String area;
     private String experiencia;
  
-public Engenheiro() {
-        area = "";
-        experiencia = "";
+public Engenheiro(String nome, int idade, double salario, String area, String experiencia) {
+        this.area = "";
+        this.experiencia = "";
     }
     
 public Engenheiro (String area, String experiencia) {
