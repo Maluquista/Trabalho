@@ -3,8 +3,8 @@ import java.util.ArrayList;
 public class CalculoDespesas {
 
     public double calcularDespesas(
-        ArrayList<Funcionario> funcionarios,
-        ArrayList<Double> despesas) {
+            ArrayList<Funcionario> funcionarios,
+            ArrayList<Double> despesas) {
 
         double total = 0;
 
