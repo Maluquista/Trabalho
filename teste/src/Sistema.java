@@ -22,7 +22,7 @@ public class Sistema {
 
             System.out.println("Deseja informar uma equipe de corrida? S/N");
             char r = sc.next().charAt(0);
-
+            sc.nextLine();
             if(r == 'S' || r == 's') {
 
 
@@ -47,7 +47,6 @@ public class Sistema {
 
                     System.out.println("Nome: ");
                     String nome = sc.nextLine();
-                    sc.next();
                     System.out.println("Idade: ");
                     int idade = sc.nextInt();
                     System.out.println("Salário: ");
@@ -84,7 +83,7 @@ public class Sistema {
                 }
                 System.out.println("Carro: \n");
                 System.out.println("Modelo: ");
-                String modelo = sc.nextLine();
+                String modelo = sc.next();
                 sc.next();
                 System.out.println("Número: ");
                 int numero = sc.nextInt();
@@ -105,8 +104,7 @@ public class Sistema {
         System.out.println("----------------------------------------\nInforme os dados da corrida:\n----------------------------------------");
 
         System.out.println("Nome: ");
-        String nome = sc.nextLine();
-        sc.next();
+        String nome = sc.next();
         System.out.println("Local: ");
         String local = sc.next();
         System.out.println("Data: ");

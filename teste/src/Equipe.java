@@ -38,10 +38,10 @@ public class Equipe {
     public String getNome(){return nome;}
 
     public String toString(){
-        return "Nome da equipe: " + getNome() +
-                pilotos +
-                mecanicos +
-                engenheiros +
-                carros;
+        return "\nNome da equipe: " + getNome() +
+                "\nPiloto:\n" + pilotos +
+                "\nMecânico:\n" + mecanicos +
+                "\nEngenheiro:\n" + engenheiros +
+                "\nCarro:\n" + carros;
     }
 }

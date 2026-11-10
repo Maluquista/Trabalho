@@ -29,7 +29,7 @@ public String getPeso() {return peso;}
 
 public String toString() {
     return super.toString() 
-        + "Numero: " + getNumero() 
+        + "\nNúmero: " + getNumero()
         + "\nPeso: " + getPeso();
 }
 }    
