@@ -55,7 +55,7 @@ public class Equipe {
         for (Engenheiro engenheiro : engenheiros) {
             texto += engenheiro;
         }
-        
+
         texto += "\nCarro:\n";
         for (Carro carro : carros) {
             texto += carro;
