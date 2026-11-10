@@ -9,7 +9,9 @@ public class Sistema {
     static ArrayList<Piloto> pilotos = new ArrayList<>();
     static ArrayList<Mecanico> mecanicos = new ArrayList<>();
     static ArrayList<Engenheiro> engenheiros = new ArrayList<>();
+    static ArrayList<Equipe> equipes = new ArrayList<>();
     static CalculoCorrida calculo = new CalculoCorrida();
+
 
     public static void informar() {
 
@@ -27,7 +29,8 @@ public class Sistema {
                 System.out.println("----------------------------------------\nInforme os dados da equipe " + (c + 1) + " da corrida:\n----------------------------------------");
 
                 System.out.println("Nome da equipe:");
-                String equipe = sc.next();
+                String nomeequipe = sc.next();
+                Equipe equipe = new Equipe(nomeequipe);
 
                 System.out.println("Funcionários = \n");
 
@@ -57,6 +60,7 @@ public class Sistema {
                         System.out.println();
                         Piloto piloto = new Piloto(nome,idade,salario,numero,peso);
                         funcionarios.add(piloto);
+                        equipe.piloto(piloto);
                     }
                     //
                     if (c2 == 1) {
@@ -64,6 +68,7 @@ public class Sistema {
                         String especialidade = sc.next();
                         Mecanico mecanico = new Mecanico(nome,idade,salario,especialidade);
                         funcionarios.add(mecanico);
+                        equipe.mecanico(mecanico);
                     }
                     //
                     if (c2 == 2) {
@@ -73,6 +78,7 @@ public class Sistema {
                         String experiencia = sc.next();
                         Engenheiro engenheiro = new Engenheiro(nome,idade,salario,area,experiencia);
                         funcionarios.add(engenheiro);
+                        equipe.engenheiro(engenheiro);
                     }
                 }
                 System.out.println("Carro = \n");
@@ -88,6 +94,8 @@ public class Sistema {
 
                 Carro carro = new Carro(modelo,numero,potencia,ano);
                 carros.add(carro);
+                equipe.carro(carro);
+                equipes.add(equipe);
             }
             else{break;}
             c++;
@@ -105,13 +113,18 @@ public class Sistema {
         Corrida corrida = new Corrida(nome,local,data);
     }
 
-    
+    public static void mostrar(){
+
+    for(int i = 0; i < equipes.size(); i++){
+
+        System.out.println(equipes.get(i).toString());
+    }
+}
+
     public static void main(String[]args){
 
         informar();
-
-
-
+        mostrar();
 
     }
 }

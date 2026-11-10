@@ -20,6 +20,10 @@ public class Equipe {
     public void engenheiro(Engenheiro engenheiro){
         engenheiros.add(engenheiro);
     }
+
+    public void carro(Carro carro){
+        carros.add(carro);
+    }
     public Equipe(){
 
         String nome = "";
