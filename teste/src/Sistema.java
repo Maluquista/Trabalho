@@ -76,7 +76,7 @@ public class Sistema {
                         System.out.println("Área: ");
                         String area = sc.next();
                         System.out.println("Experiência: ");
-                        String experiencia = sc.nextLine();
+                        String experiencia = sc.next();
                         Engenheiro engenheiro = new Engenheiro(nome,idade,salario,area,experiencia);
                         funcionarios.add(engenheiro);
                         equipe.engenheiro(engenheiro);
