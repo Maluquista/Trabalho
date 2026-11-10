@@ -108,7 +108,8 @@ public class Sistema {
         String nome = sc.nextLine();
         sc.next();
         System.out.println("Local: ");
-        String local = sc.next();
+        String local = sc.nextLine();
+        sc.next();
         System.out.println("Data: ");
         String data = sc.next();
         Corrida corrida = new Corrida(nome,local,data);

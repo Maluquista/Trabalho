@@ -32,9 +32,9 @@ public class Carro {
 
 
     public String toString(){
-        return "Modelo: " + getModelo() +
-                "Número: " + getNumero() +
-                "Potência: " + getPotencia() +
-                "Ano: " + getAno();
+        return "\nModelo: " + getModelo() +
+                "\nNúmero: " + getNumero() +
+                "\nPotência: " + getPotencia() +
+                "\nAno: " + getAno();
     }
 }

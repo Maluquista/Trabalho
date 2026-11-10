@@ -31,7 +31,7 @@ public String getExperiencia() {return experiencia;}
 
 public String toString() {
     return super.toString() 
-        + "Numero: " + getArea()
-        + "\nPeso: " + getExperiencia();
+        + "\nÁrea: " + getArea()
+        + "\nExperiência: " + getExperiencia();
 }
 }    
