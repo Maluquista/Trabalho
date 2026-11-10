@@ -91,9 +91,20 @@ public class Sistema {
             }
 
 
+
+
             else{break;}
             c++;
         }
+
+        System.out.println("----------------------------------------\nInforme os dados da corrida:\n----------------------------------------");
+
+        System.out.println("Nome: ");
+        String nome = sc.next();
+        System.out.println("Local: ");
+        String local = sc.next();
+        System.out.println("Data: ");
+        String data = sc.next();
 
     }
     public static void main(String[]args){
