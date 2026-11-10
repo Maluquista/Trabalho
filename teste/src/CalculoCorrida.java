@@ -26,14 +26,16 @@ public class CalculoCorrida {
             }
         }
 
-        //Exibe ordem de chegada
+         // Exibe a ordem da corrida
         System.out.println("\n===== ORDEM DA CORRIDA =====");
 
         for (int i = 0; i < ordem.size(); i++) {
 
             System.out.println("\n" + (i + 1) + "º Lugar");
+
             System.out.println("Carro: " +
                     ordem.get(i).getModelo());
+
             System.out.println("Potência: " +
                     ordem.get(i).getPotencia() + " CV");
         }
