@@ -37,11 +37,31 @@ public class Equipe {
 
     public String getNome(){return nome;}
 
-    public String toString(){
-        return "\nNome da equipe: " + getNome() +
-                "\nPiloto:" + pilotos +
-                "\nMecânico:" + mecanicos +
-                "\nEngenheiro:" + engenheiros +
-                "\nCarro:" + carros;
+    public String toString() {
+
+        String texto = "\nNome da equipe: " + getNome();
+
+        texto += "\nPiloto:\n";
+        for (Piloto piloto : pilotos) {
+            texto += piloto;
+        }
+
+        texto += "\nMecânico:\n";
+        for (Mecanico mecanico : mecanicos) {
+            texto += mecanico;
+        }
+
+        texto += "\nEngenheiro:\n";
+        for (Engenheiro engenheiro : engenheiros) {
+            texto += engenheiro;
+        }
+        
+        texto += "\nCarro:\n";
+        for (Carro carro : carros) {
+            texto += carro;
+        }
+
+        return texto;
     }
-}
+    }
+
