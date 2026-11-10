@@ -18,13 +18,16 @@ public class Sistema {
         while (true) {
 
 
-            System.out.println("Deseja informar uma equipe de corrido? S/N");
+            System.out.println("Deseja informar uma equipe de corrida? S/N");
             char r = sc.next().charAt(0);
 
             if(r == 'S' || r == 's') {
 
 
                 System.out.println("----------------------------------------\nInforme os dados da equipe " + (c + 1) + " da corrida:\n----------------------------------------");
+
+                System.out.println("Nome da equipe:");
+                String equipe = sc.next();
 
                 System.out.println("Funcionários = \n");
 
@@ -50,7 +53,7 @@ public class Sistema {
                         System.out.println("Número: ");
                         int numero = sc.nextInt();
                         System.out.println("Peso: ");
-                        double peso = sc.nextDouble();
+                        String peso = sc.next();
                         System.out.println();
                         Piloto piloto = new Piloto(nome,idade,salario,numero,peso);
                         funcionarios.add(piloto);

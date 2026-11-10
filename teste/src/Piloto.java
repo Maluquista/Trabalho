@@ -3,7 +3,7 @@ public class Piloto extends Funcionario {
     private int numero;
     private String peso;
  
-public Piloto(String nome, int idade, double salario, int numero, double peso) {
+public Piloto(String nome, int idade, double salario, int numero, String peso) {
         this.numero = 0;
         this.peso = "";
     }

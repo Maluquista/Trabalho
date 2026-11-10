@@ -22,8 +22,6 @@ public Corrida (String nome, String local, String data, int posicao, double desp
     this.despesas = despesas;
 }
 
-
-
 public void setNome (String nome) {
     this.nome = nome;
 }
