@@ -2,18 +2,18 @@ public class Piloto extends Funcionario {
 
     private int numero;
     private String peso;
- 
-public Piloto(String nome, int idade, double salario, int numero, String peso) {
-        this.numero = 0;
-        this.peso = "";
+
+    public Piloto(){
+        super();
+        numero = 0;
+        peso = "";
     }
-    
-public Piloto (int numero, String peso) {
-    this.numero = numero;
-    this.peso = peso;
-}
 
-
+public Piloto(String nomeset, int idadeset, double salarioset, int numeroset, String pesoset) {
+        super(nomeset,idadeset,salarioset);
+        numero = numeroset;
+        peso = pesoset;
+    }
 
 public void setNumero (int numero) {
     this.numero = numero;
