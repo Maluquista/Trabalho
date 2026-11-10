@@ -110,6 +110,8 @@ public class Sistema {
     public static void main(String[]args){
 
         informar();
+        CalculoCorrida calculo = new CalculoCorrida();
+        calculo.calcularOrdem(carros);
 
 
     }
