@@ -41,22 +41,22 @@ public class Equipe {
 
         String texto = "\nNome da equipe: " + getNome();
 
-        texto += "\nPiloto:";
+        texto += "\n\nPiloto:";
         for (Piloto piloto : pilotos) {
             texto += piloto;
         }
 
-        texto += "\nMecânico:";
+        texto += "\n\nMecânico:";
         for (Mecanico mecanico : mecanicos) {
             texto += mecanico;
         }
 
-        texto += "\nEngenheiro:";
+        texto += "\n\nEngenheiro:";
         for (Engenheiro engenheiro : engenheiros) {
             texto += engenheiro;
         }
 
-        texto += "\nCarro:\n";
+        texto += "\n\nCarro:";
         for (Carro carro : carros) {
             texto += carro;
         }
