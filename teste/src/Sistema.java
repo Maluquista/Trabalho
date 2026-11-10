@@ -100,6 +100,10 @@ public class Sistema {
             else{break;}
             c++;
         }
+<<<<<<< HEAD
+=======
+        
+>>>>>>> 0cf8308a29512152d81654060d705523f14065df
 
         System.out.println("----------------------------------------\nInforme os dados da corrida:\n----------------------------------------");
 
@@ -124,6 +128,7 @@ public class Sistema {
 
         informar();
         mostrar();
+        calculo.calcularOrdem(carros);
 
     }
 }
