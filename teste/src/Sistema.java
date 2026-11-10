@@ -66,7 +66,7 @@ public class Sistema {
                     //
                     if (c2 == 1) {
                         System.out.println("Especialidade: ");
-                        String especialidade = sc.nextLine();
+                        String especialidade = sc.next();
                         Mecanico mecanico = new Mecanico(nome,idade,salario,especialidade);
                         funcionarios.add(mecanico);
                         equipe.mecanico(mecanico);
