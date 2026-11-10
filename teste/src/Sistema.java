@@ -106,6 +106,7 @@ public class Sistema {
 
         System.out.println("Nome: ");
         String nome = sc.nextLine();
+        sc.next();
         System.out.println("Local: ");
         String local = sc.next();
         System.out.println("Data: ");
