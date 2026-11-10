@@ -36,13 +36,13 @@ public class Sistema {
 
                 for(int c2 = 0; c2 <= 2; c2++) {
                     if (c2 == 0) {
-                        System.out.println("Piloto ->");
+                        System.out.println("--- Piloto ---");
                     }
                     if(c2 == 1){
-                        System.out.println("Mecânico ->");
+                        System.out.println("--- Mecânico ---");
                     }
                     if(c2 == 2){
-                        System.out.println("Engenheiro ->");
+                        System.out.println("--- Engenheiro ---");
                     }
 
                     System.out.println("Nome: ");
