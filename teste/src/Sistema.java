@@ -100,7 +100,6 @@ public class Sistema {
             else{break;}
             c++;
         }
-        calculo.calcularOrdem(carros);
 
         System.out.println("----------------------------------------\nInforme os dados da corrida:\n----------------------------------------");
 

@@ -27,8 +27,6 @@ public void setPeso (String peso) {
 public int getNumero() {return numero;}
 public String getPeso() {return peso;}
 
-
-
 public String toString() {
     return super.toString() 
         + "Numero: " + getNumero() 
