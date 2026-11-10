@@ -9,7 +9,7 @@ public class Sistema {
     static ArrayList<Piloto> pilotos = new ArrayList<>();
     static ArrayList<Mecanico> mecanicos = new ArrayList<>();
     static ArrayList<Engenheiro> engenheiros = new ArrayList<>();
-
+    static CalculoCorrida calculo = new CalculoCorrida();
 
     public static void informar() {
 
@@ -89,13 +89,10 @@ public class Sistema {
                 Carro carro = new Carro(modelo,numero,potencia,ano);
                 carros.add(carro);
             }
-
-
-
-
             else{break;}
             c++;
         }
+        calculo.calcularOrdem(carros);
 
         System.out.println("----------------------------------------\nInforme os dados da corrida:\n----------------------------------------");
 
@@ -105,13 +102,15 @@ public class Sistema {
         String local = sc.next();
         System.out.println("Data: ");
         String data = sc.next();
-
+        Corrida corrida = new Corrida(nome,local,data);
     }
+
+    
     public static void main(String[]args){
 
         informar();
-        CalculoCorrida calculo = new CalculoCorrida();
-        calculo.calcularOrdem(carros);
+
+
 
 
     }
