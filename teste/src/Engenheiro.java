@@ -3,17 +3,17 @@ public class Engenheiro extends Funcionario {
     private String area;
     private String experiencia;
  
-public Engenheiro(String nome, int idade, double salario, String area, String experiencia) {
+public Engenheiro() {
+        super();
         this.area = "";
         this.experiencia = "";
     }
     
-public Engenheiro (String area, String experiencia) {
+public Engenheiro (String nome, int idade, double salario,String area, String experiencia,) {
+    super(nome, idade, salario);
     this.area = area;
     this.experiencia = experiencia;
 }
-
-
 
 public void setArea (String area) {
     this.area = area;
