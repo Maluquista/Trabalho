@@ -74,7 +74,7 @@ public class Sistema {
                     //
                     if (c2 == 2) {
                         System.out.println("Área: ");
-                        String area = sc.nextLine();
+                        String area = sc.next();
                         System.out.println("Experiência: ");
                         String experiencia = sc.nextLine();
                         Engenheiro engenheiro = new Engenheiro(nome,idade,salario,area,experiencia);
