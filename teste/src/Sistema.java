@@ -47,6 +47,7 @@ public class Sistema {
 
                     System.out.println("Nome: ");
                     String nome = sc.nextLine();
+                    sc.next();
                     System.out.println("Idade: ");
                     int idade = sc.nextInt();
                     System.out.println("Salário: ");
