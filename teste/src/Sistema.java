@@ -46,7 +46,7 @@ public class Sistema {
                     }
 
                     System.out.println("Nome: ");
-                    String nome = sc.nextLine();
+                    String nome = sc.next();
                     System.out.println("Idade: ");
                     int idade = sc.nextInt();
                     sc.nextLine();
@@ -58,7 +58,7 @@ public class Sistema {
                         System.out.println("Número: ");
                         int numero = sc.nextInt();
                         System.out.println("Peso: ");
-                        String peso = sc.nextLine();
+                        String peso = sc.next();
                         System.out.println();
                         Piloto piloto = new Piloto(nome,idade,salario,numero,peso);
                         funcionarios.add(piloto);
@@ -67,7 +67,7 @@ public class Sistema {
                     //
                     if (c2 == 1) {
                         System.out.println("Especialidade: ");
-                        String especialidade = sc.nextLine();
+                        String especialidade = sc.next();
                         Mecanico mecanico = new Mecanico(nome,idade,salario,especialidade);
                         funcionarios.add(mecanico);
                         equipe.mecanico(mecanico);
@@ -75,9 +75,9 @@ public class Sistema {
                     //
                     if (c2 == 2) {
                         System.out.println("Área: ");
-                        String area = sc.nextLine();
+                        String area = sc.next();
                         System.out.println("Experiência: ");
-                        String experiencia = sc.nextLine();
+                        String experiencia = sc.next();
                         Engenheiro engenheiro = new Engenheiro(nome,idade,salario,area,experiencia);
                         funcionarios.add(engenheiro);
                         equipe.engenheiro(engenheiro);
@@ -85,14 +85,13 @@ public class Sistema {
                 }
                 System.out.println("Carro: \n");
                 System.out.println("Modelo: ");
-                String modelo = sc.nextLine();
+                String modelo = sc.next();
                 System.out.println("Número: ");
                 int numero = sc.nextInt();
                 System.out.println("Potência: ");
                 int potencia = sc.nextInt();
                 System.out.println("Ano: ");
                 int ano = sc.nextInt();
-                sc.nextLine();
 
                 Carro carro = new Carro(modelo,numero,potencia,ano);
                 carros.add(carro);
