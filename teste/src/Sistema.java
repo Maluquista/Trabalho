@@ -116,6 +116,8 @@ public class Sistema {
 
     for(int i = 0; i < equipes.size(); i++){
 
+        System.out.println("\n===== EQUIPE " + (i + 1) + " =====");
+
         System.out.println(equipes.get(i).toString());
     }
 }
