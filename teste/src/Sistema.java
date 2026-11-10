@@ -46,7 +46,7 @@ public class Sistema {
                     }
 
                     System.out.println("Nome: ");
-                    String nome = sc.next();
+                    String nome = sc.nextLine();
                     System.out.println("Idade: ");
                     int idade = sc.nextInt();
                     System.out.println("Salário: ");
@@ -65,7 +65,7 @@ public class Sistema {
                     //
                     if (c2 == 1) {
                         System.out.println("Especialidade: ");
-                        String especialidade = sc.next();
+                        String especialidade = sc.nextLine();
                         Mecanico mecanico = new Mecanico(nome,idade,salario,especialidade);
                         funcionarios.add(mecanico);
                         equipe.mecanico(mecanico);
@@ -73,9 +73,9 @@ public class Sistema {
                     //
                     if (c2 == 2) {
                         System.out.println("Área: ");
-                        String area = sc.next();
+                        String area = sc.nextLine();
                         System.out.println("Experiência: ");
-                        String experiencia = sc.next();
+                        String experiencia = sc.nextLine();
                         Engenheiro engenheiro = new Engenheiro(nome,idade,salario,area,experiencia);
                         funcionarios.add(engenheiro);
                         equipe.engenheiro(engenheiro);
@@ -84,7 +84,7 @@ public class Sistema {
                 System.out.println("Carro = \n");
                 System.out.println("Modelo: ");
                 String modelo = sc.next();
-                sc.next();
+                sc.nextLine();
                 System.out.println("Número: ");
                 int numero = sc.nextInt();
                 System.out.println("Potência: ");
@@ -100,15 +100,11 @@ public class Sistema {
             else{break;}
             c++;
         }
-<<<<<<< HEAD
-=======
-        
->>>>>>> 0cf8308a29512152d81654060d705523f14065df
 
         System.out.println("----------------------------------------\nInforme os dados da corrida:\n----------------------------------------");
 
         System.out.println("Nome: ");
-        String nome = sc.next();
+        String nome = sc.nextLine();
         System.out.println("Local: ");
         String local = sc.next();
         System.out.println("Data: ");
