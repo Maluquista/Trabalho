@@ -31,8 +31,8 @@ public String getLocal() {return local;}
 public String getData() {return data;}
 
     public String toString(){
-    return "Nome da corrida: " + getNome() +
-            "Local: " + getLocal() +
-            "Data: " + getData();
+    return "\nNome da corrida: " + getNome() +
+            "\nLocal: " + getLocal() +
+            "\nData: " + getData();
     }
 }

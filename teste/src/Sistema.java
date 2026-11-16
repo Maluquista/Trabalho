@@ -11,9 +11,9 @@ public class Sistema {
     static ArrayList<Engenheiro> engenheiros = new ArrayList<>();
     static ArrayList<Equipe> equipes = new ArrayList<>();
     static CalculoCorrida calculo = new CalculoCorrida();
+    static Corrida corrida = new Corrida();
 
-
-    public static void informar() {
+    public static void informar() { // Coletar todas as informações
 
 
         int c  = 0;
@@ -110,10 +110,10 @@ public class Sistema {
         String local = sc.next();
         System.out.println("Data: ");
         String data = sc.next();
-        Corrida corrida = new Corrida(nome,local,data);
+        corrida = new Corrida(nome,local,data);
     }
 
-    public static void mostrar(){
+    public static void mostrar(){ // Mostrar todas as informações
 
     for(int i = 0; i < equipes.size(); i++){
 
@@ -121,6 +121,8 @@ public class Sistema {
 
         System.out.println(equipes.get(i).toString());
     }
+        System.out.println("\n===== INFORMAÇÕES DA CORRIDA" + " =====");
+        System.out.println(corrida.toString());
 }
 
     public static void main(String[]args){
