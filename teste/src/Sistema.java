@@ -127,6 +127,8 @@ public class Sistema {
 
     public static void main(String[]args){
 
+        System.out.println("TRABALHO DESENVOLVIDO POR GUSTAVO ELIAS LUIZ E GUSTAVO COSER DE SOUZA");
+        System.out.println("----------------------------------------");
         informar();
         mostrar();
         calculo.calcularOrdem(carros);
