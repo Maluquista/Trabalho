@@ -14,7 +14,7 @@ public class Sistema {
 
     public static void menu() { // Coletar todas as informações
 
-        while(true) {
+        while (true) {
             System.out.println("TRABALHO DESENVOLVIDO POR GUSTAVO ELIAS LUIZ E GUSTAVO COSER DE SOUZA");
             System.out.println("----------------------------------------");
             System.out.println("\n===== MENU =====");
@@ -68,7 +68,6 @@ public class Sistema {
                             pilotos.add(piloto);
                             equipe.piloto(piloto);
                         }
-                        //
                         if (c2 == 1) {
                             System.out.println("Especialidade: ");
                             String especialidade = sc.next();
@@ -76,7 +75,6 @@ public class Sistema {
                             mecanicos.add(mecanico);
                             equipe.mecanico(mecanico);
                         }
-                        //
                         if (c2 == 2) {
                             System.out.println("Área: ");
                             String area = sc.next();
@@ -136,46 +134,45 @@ public class Sistema {
                     System.out.println("Encerrando o sistema...");
                     break;
             }
-            if(esc == 0)
+            if (esc == 0)
                 break;
         }
-
     }
 
-    public static void mostrar(int esc){ // Mostrar todas as informações
+    public static void mostrar(int esc) { // Mostrar todas as informações
 
-        switch(esc){
+        switch (esc) {
 
             case 3:
-            for(int i = 0; i < pilotos.size(); i ++){
-                System.out.println(pilotos.get(i).toString());
-            }
+                for (int i = 0; i < pilotos.size(); i++) {
+                    System.out.println(pilotos.get(i).toString());
+                }
                 break;
             case 4:
-                for(int i = 0; i < mecanicos.size(); i ++){
+                for (int i = 0; i < mecanicos.size(); i++) {
                     System.out.println(mecanicos.get(i).toString());
                 }
                 break;
             case 5:
-                for(int i = 0; i < engenheiros.size(); i ++){
+                for (int i = 0; i < engenheiros.size(); i++) {
                     System.out.println(engenheiros.get(i).toString());
                 }
                 break;
             case 6:
-                for(int i = 0; i < carros.size(); i ++){
+                for (int i = 0; i < carros.size(); i++) {
                     System.out.println(carros.get(i).toString());
                 }
                 break;
             case 7:
-                for(int i = 0; i < equipes.size(); i++){
+                for (int i = 0; i < equipes.size(); i++) {
 
                     System.out.println(equipes.get(i).toString());
                 }
                 break;
         }
-}
+    }
 
-    public static void main(String[]args){
+    public static void main(String[] args) {
 
         menu();
     }

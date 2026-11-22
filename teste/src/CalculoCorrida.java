@@ -15,7 +15,7 @@ public class CalculoCorrida {
             for (int j = i + 1; j < ordem.size(); j++) {
 
                 if (ordem.get(i).getPotencia() <
-                    ordem.get(j).getPotencia()) {
+                        ordem.get(j).getPotencia()) {
 
                     aux = ordem.get(i);
 
@@ -26,7 +26,7 @@ public class CalculoCorrida {
             }
         }
 
-         // Exibe a ordem da corrida
+        // Exibe a ordem da corrida
         System.out.println("\n===== ORDEM DA CORRIDA =====");
 
         for (int i = 0; i < ordem.size(); i++) {

@@ -8,7 +8,7 @@ public class Mecanico extends Funcionario{
     }
 
     public Mecanico(String nomeset, int idadeset, double salarioset, String especialidadeset){
-        super(nomeset,idadeset,salarioset);
+        super(nomeset, idadeset, salarioset);
         especialidade = especialidadeset;
     }
     public void setEspecialidade(String especialidadeset) {especialidade = especialidadeset;}
